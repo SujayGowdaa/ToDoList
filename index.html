@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Vanilla JS To-Do App</title>
+  </head>
+  <body>
+    <header><h1>Vanilla JS To-Do App</h1></header>
+    <main>
+      <div class="parent-container">
+        <label for="todo" class="label">add todo</label>
+        <div class="child-container">
+          <input id="todo" class="input" type="text" placeholder="enter task" />
+          <button class="add-button">add task</button>
+        </div>
+      </div>
+      <div>
+        <h2 class="todo-heading">todo tasks</h2>
+        <ul id="task-container" class="list-container">
+          <li class="no-item task-item">no item</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="completed-heading">completed tasks</h2>
+        <ul id="completed-list" class="list-container">
+          <li class="no-item completed-item">no item</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="removed-heading">removed tasks</h2>
+        <ul id="removed-list" class="list-container">
+          <li class="no-item removed-item">no item</li>
+        </ul>
+      </div>
+    </main>
+    <footer></footer>
+  </body>
+  <script src="./script.js"></script>
+</html>
